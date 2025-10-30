@@ -3,7 +3,7 @@ void main(){
   runApp(
     MaterialApp(
       home: Container(
-        color: Colors.amber,
+        color: Colors.blue,
         padding: EdgeInsets.all(40),
         margin: EdgeInsets.all(40),
         child: Container(
